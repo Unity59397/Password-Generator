@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero-title">Password Generator</header>
+    <div class="container">
+        <label for="passwordLength">Password length</label>
+        <input type="number" id="passwordLength" value="1" min="1" max="100">
+        <div class="slidecontainer">
+            <input type="range" min="1" max="100" value="1" class="slider" id="numRange">
+        </div>
+        <div class="checklist">
+            <div class="checkbox-row">
+                <input type="checkbox" id="includeLowercase">
+                <label for="includeLowercase">Lowercase</label>
+            </div>
+            <div class="checkbox-row">
+                <input type="checkbox" id="includeUppercase">
+                <label for="includeUppercase">Uppercase</label>
+            </div>
+            <div class="checkbox-row">
+                <input type="checkbox" id="includeNumbers">
+                <label for="includeNumbers">Numbers</label>
+            </div>
+            <div class="checkbox-row">
+                <input type="checkbox" id="includeSymbols">
+                <label for="includeSymbols">Symbols</label>
+            </div>
+
+            <div class="button-row">
+                <button type="button" id="generateButton">Generate Password</button>
+                <button type="button" id="copyPasswordButton" disabled>Copy Password</button>
+            </div>
+        </div>
+        <label for="password">Generated Password</label>
+        <input type="text" id="password" value="Your password will appear here." readonly>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
